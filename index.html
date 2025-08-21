@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolo para Criação de Projetos Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Protocolo para Criação de Projetos Web</h1>
+            <p>Um guia completo para desenvolvimento de projetos web seguindo boas práticas</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="protocol-nav">
+            <ul>
+                <li><a href="#planejamento">1. Planejamento e Definição</a></li>
+                <li><a href="#estrutura">2. Estrutura de Projeto</a></li>
+                <li><a href="#desenvolvimento">3. Desenvolvimento</a></li>
+                <li><a href="#design">4. Design e UX</a></li>
+                <li><a href="#qualidade">5. Qualidade</a></li>
+                <li><a href="#documentacao">6. Documentação</a></li>
+                <li><a href="#deploy">7. Deploy e Manutenção</a></li>
+                <li><a href="#validacao">8. Validação de Conteúdo</a></li>
+                <li><a href="#regras">9. Regras Gerais</a></li>
+                <li><a href="#template">10. Template</a></li>
+            </ul>
+        </nav>
+
+        <section id="planejamento" class="protocol-section">
+            <h2>1. Fase de Planejamento e Definição</h2>
+
+            <h3>1.1. Definição de Escopo</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Identificar objetivo principal do projeto</li>
+                <li><input type="checkbox"> Listar funcionalidades essenciais</li>
+                <li><input type="checkbox"> Definir público-alvo e necessidades</li>
+                <li><input type="checkbox"> Estabelecer metas mensuráveis</li>
+            </ul>
+
+            <h3>1.2. Análise de Requisitos</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Requisitos funcionais (o que o sistema deve fazer)</li>
+            </ul>
+
+            <h3>1.3. Benchmarking</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Pesquisar soluções similares existentes</li>
+                <li><input type="checkbox"> Extrair ideias e melhores práticas</li>
+            </ul>
+        </section>
+
+        <section id="estrutura" class="protocol-section">
+            <h2>2. Protocolo de Estrutura de Projeto</h2>
+
+            <h3>2.1. Organização de Diretórios (Base)</h3>
+            <pre><code>nome-do-projeto/
+├── index.html
+├── css/
+│   ├── style.css
+│   ├── reset.css
+│   ├── components/
+│   └── utilities/
+├── js/
+│   ├── main.js
+│   ├── modules/
+│   └── utils/
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+├── pages/
+│   ├── (páginas secundárias)
+├── docs/
+│   ├── especificacoes.md
+│   └── referencias.md
+└── README.md</code></pre>
+            <div class="command-box">
+                <button class="copy-btn" onclick="copyCommand()"
+                    style="background-color: rgb(105, 104, 166); border-radius: 7px;">Copiar</button><br>
+                <p>Código pra gerar a estrutura pelo terminal:</p><br>
+                <code id="command">mkdir -p
+                    meu-projeto/{css/{components,utilities},js/{modules,utils},assets/{images,icons,fonts},pages,docs}
+                    && touch meu-projeto/index.html meu-projeto/css/style.css meu-projeto/css/reset.css
+                    meu-projeto/js/main.js meu-projeto/docs/especificacoes.md meu-projeto/docs/referencias.md
+                    meu-projeto/README.md</code>
+            </div>
+            <h3>2.2. Regras para Estrutura</h3>
+            <ul>
+                <li><strong>Nomenclatura</strong>: Usar apenas letras minúsculas, hífens e números</li>
+                <li><strong>Organização</strong>: Separar por funcionalidade, não por tipo</li>
+                <li><strong>Componentização</strong>: Criar componentes reutilizáveis</li>
+                <li><strong>Documentação</strong>: Manter README atualizado com instruções de setup</li>
+            </ul>
+        </section>
+
+        <section id="desenvolvimento" class="protocol-section">
+            <h2>3. Protocolo de Desenvolvimento</h2>
+
+            <h3>3.1. Controle de Versão (Git)</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Inicializar repositório Git</li>
+                <li><input type="checkbox"> Estabelecer convenção de commits</li>
+            </ul>
+
+            <h3>3.2. Padrões de Código</h3>
+            <ul>
+                <li><strong>HTML</strong>: Semântico, acessível</li>
+                <li><strong>CSS</strong>: reutlização e noçâo de cores e metodologias com palhetas e IA</li>
+                <li><strong>JavaScript</strong>: módulos, funções puras e MUIITA IA</li>
+            </ul>
+        </section>
+
+        <section id="design" class="protocol-section">
+            <h2>4. Protocolo de Design e UX</h2>
+
+            <h3>4.1. Design System</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Definir paleta de cores</li>
+                <li><input type="checkbox"> Estabelecer tipografia</li>
+                <li><input type="checkbox"> Criar componentes de interface padrão</li>
+                <li><input type="checkbox"> Definir sistema de espaçamento</li>
+            </ul>
+
+            <h3>4.2. Responsividade</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Definir breakpoints padrão</li>
+                <li><input type="checkbox"> Estratégia mobile-first ou desktop-first</li>
+                <li><input type="checkbox"> Testar em dispositivos reais</li>
+            </ul>
+
+            <h3>4.3. Acessibilidade</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Garantir navegação por teclado</li>
+                <li><input type="checkbox"> Contraste adequado de cores</li>
+                <li><input type="checkbox"> Textos alternativos</li>
+            </ul>
+        </section>
+
+        <section id="qualidade" class="protocol-section">
+            <h2>5. Protocolo de Qualidade</h2>
+
+            <h3>5.1. Testes</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Testes de usabilidade</li>
+                <li><input type="checkbox"> Testes de performance</li>
+                <li><input type="checkbox"> Testes de validação de código</li>
+            </ul>
+
+            <h3>5.2. Performance</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Otimização de imagens</li>
+                <li><input type="checkbox"> Leitura de arquivos</li>
+            </ul>
+
+            <h3>5.3. SEO</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Meta tags apropriadas em inglês</li>
+                <li><input type="checkbox"> Estrutura correta</li>
+                <li><input type="checkbox"> Estrutura amigavel</li>
+            </ul>
+        </section>
+
+        <section id="documentacao" class="protocol-section">
+            <h2>6. Protocolo de Documentação</h2>
+
+            <h3>6.1. Documentação Técnica</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Comentários no código</li>
+                <li><input type="checkbox"> Documentação de componentes</li>
+            </ul>
+
+            <h3>6.2. Documentação para Usuários</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Manual de uso</li>
+                <li><input type="checkbox"> FAQ</li>
+                <li><input type="checkbox"> Changelog</li>
+            </ul>
+        </section>
+
+        <section id="deploy" class="protocol-section">
+            <h2>7. Protocolo de Deploy e Manutenção</h2>
+
+            <h3>7.1. Ambiente de Produção</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Nunca fazer commit antes do final da sexta-feira</li>
+            </ul>
+
+            <h3>7.2. Monitoramento</h3>
+            <ul class="checklist">
+                <li><input type="checkbox"> Monitorar performance</li>
+                <li><input type="checkbox"> Monitorar erros</li>
+            </ul>
+        </section>
+
+        <section id="validacao" class="protocol-section">
+            <h2>8. Validação de Conteúdo</h2>
+            <ul class="checklist">
+                <li><input type="checkbox"> Revisão ortográfica</li>
+                <li><input type="checkbox"> Verificação de links</li>
+                <li><input type="checkbox"> Validação de formulários</li>
+                <li><input type="checkbox"> Testes de usabilidade</li>
+            </ul>
+        </section>
+
+        <section id="regras" class="protocol-section">
+            <h2>9. Regras Gerais do Protocolo</h2>
+            <ol>
+                <li><strong>Versionamento</strong>: Sempre usar controle de versão</li>
+                <li><strong>Comunicação</strong>: Manter documentação atualizada</li>
+                <li><strong>Backup</strong>: Manter backups regulares</li>
+                <li><strong>Segurança</strong>: Nunca commitar dados sensíveis</li>
+                <li><strong>Acessibilidade</strong>: Implementar desde o início</li>
+            </ol>
+        </section>
+
+        <section id="template" class="protocol-section">
+            <h2>10. Template para Novos Projetos</h2>
+            <p>Para iniciar rapidamente, crie um template base com:</p>
+            <ul>
+                <li>Estrutura de pastas padrão</li>
+                <li>Arquivos básicos (HTML, CSS, JS)</li>
+                <li>Configurações essenciais</li>
+                <li>Documentação inicial</li>
+            </ul>
+            <p>Este protocolo garante que todos os projetos comecem com uma base sólida, seguindo boas práticas e
+                mantendo consistência entre diferentes desenvolvimentos.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Protocolo para Criação de Projetos Web - Desenvolvido seguindo as melhores práticas</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js">
+        function copyCommand() {
+            const command = document.getElementById('command').textContent;
+            navigator.clipboard.writeText(command).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                const originalText = btn.textContent;
+                btn.textContent = 'Copiado!';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            });
+        }
+
+    </script>
+</body>
+
+</html>
